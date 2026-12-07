@@ -1,0 +1,17 @@
+{
+  "$comment": "Managed automatically when syncing with upstream. Do not edit by hand.",
+  "schema_version": 1,
+  "onboarding_type": "copied",
+  "action_type": "node",
+  "upstream": {
+    "repository": "seanmiddleditch/gha-setup-ninja",
+    "synced_tag": "v6",
+    "synced_commit": "3b1f8f94a2f8254bd26914c4ab9474d4f0015f67",
+    "archived": true
+  },
+  "build": {
+    "package_manager": "npm@11.19.1",
+    "node_version": "24",
+    "script": "build"
+  }
+}
